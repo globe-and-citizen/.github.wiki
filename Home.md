@@ -22,3 +22,20 @@ Inline comments should follow conventions like https://jsdoc.app/about-getting-s
 1. Group updates
 2. Feedback, concerns, comments
 3. Round table "show-and-tell"
+
+# \<Types\> of Commits
+(from: https://quasar.dev/contribution-guide/commit-conventions)
+
+- feat - new feature for the user, not a new feature for build script
+- fix - bug fix for the user, not a fix to a build script
+- docs - documentation only changes
+- style - changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc.)
+- refactor - refactoring production code, a code change that neither fixes a bug nor adds a feature
+- chore - other changes that don’t modify src or test files (no production code change) and dependency updates
+- perf - change that improves performance
+- revert - reverts a previous commit
+- test - adding missing tests, refactoring tests; no production code change
+- build - changes that affect the build system or external dependencies (e.g. ui/build/*)
+- ci - changes to our Continuous Integrations configuration files and scripts (e.g. GitHub Actions)
+ 
+
