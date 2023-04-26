@@ -39,3 +39,6 @@ Inline comments should follow conventions like https://jsdoc.app/about-getting-s
 - ci - changes to our Continuous Integrations configuration files and scripts (e.g. GitHub Actions)
  
 
+# OKR Maintain Discipline and move us all forward
+Ideally, we should all have our current objectives, plans, and status publically visible and published.
+
