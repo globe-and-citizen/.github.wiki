@@ -7,10 +7,13 @@ Asynchronous communication is any communication _not_ requiring real time partic
 3. Experiment with tooling without forgetting point #2
 4. Allow people NOT to respond. 
 5. Share freely openly about your ongoing task, deliverables, and status. 
+6. Discord, or another primary means of communications, is not mandatory on your personal phone. Unplug. It's okay.
+7. Expect non-linear work days.
 
-
-# Examples of When to Use Asynchronous Communication
-1.   
-2. 
-3. 
+# Examples of When to Use SYNCHORNOUS Communication
+1. External stake holder engagement (e.g., sales)
+2. First time, meet-n-greet 
+3. Emotionally sensitive topics
+4. When you know it's the right thing to do
+5. Retrospectives and celebrations
 
