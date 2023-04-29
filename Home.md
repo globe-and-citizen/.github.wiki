@@ -24,7 +24,7 @@ Inline comments should follow conventions like https://jsdoc.app/about-getting-s
 3. Round table "show-and-tell"
 
 # \<Types\> of Commits
-(from: https://quasar.dev/contribution-guide/commit-conventions)
+(from: https://quasar.dev/how-to-contribute/commit-conventions#introduction)
 
 - feat - new feature for the user, not a new feature for build script
 - fix - bug fix for the user, not a fix to a build script
