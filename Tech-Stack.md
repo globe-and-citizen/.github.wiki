@@ -1,4 +1,3 @@
-# Globe & Citizen teck Stack JS
 # Globe & Citizen Stack
 
 ## Stack JS
