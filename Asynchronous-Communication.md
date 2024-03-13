@@ -28,3 +28,8 @@ For your daily meeting you should reply to these questions :
 - What will I do next week?
 - What are the barriers am I facing? 
 
+## Document your process
+- Writing content to explain what you learn so your team can learn from you. 
+- Explain what are the problems you face and how you fix them.
+
+
