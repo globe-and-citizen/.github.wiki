@@ -1,6 +1,6 @@
 # Globe & Citizen Stack
 
-## Stack JS
+## Javascript
 
 - Typescript
 - VueJs
@@ -25,7 +25,7 @@ QA:
 - Titest
 - Sentry
 
-## Stack Blockchain
+## Blockchain
 
 - SIWE
 - Solidity
@@ -41,9 +41,9 @@ QA:
 - Github Action
 - Cloudflare
 
-## Ressources
+## Resources
 
-There is sommes resources for learning VueJs & Web3
+Here are some resources for learning VueJs & Web3
 
 VueJS:
 
