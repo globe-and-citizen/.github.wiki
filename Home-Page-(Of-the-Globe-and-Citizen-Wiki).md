@@ -11,12 +11,24 @@ We offer opportunities for individuals to join an early-stage company, contribut
 
 As a company at the forefront of Web3.0, we are dedicated to becoming the premier distributed news network. Our focus on developing innovative projects aligns with our vision for a sustainably self-funded organization, prioritizing long-term growth over immediate profits.
 
-### Who are we ?
-### Vision
-### Mission 
-### Goal
-### Value
+### Who are we:
+A motley crew of technology innovators spread all around the world. 
+
+### Vision:
+The end of a multi-tiered global economy: A world in which anyone, from anywhere, has the capacity to be a first class participant. 
+
+### Mission: 
+To be the world's first, viable, Crypto Native Corporation responsible for creating, managing, and developing web3.0's premier news network, "Globe & Citizen: News of Our World." 
+
+### Goal:
+Create a portal where motivated entrepreneurs are able to spin up innovative crypto native companies and bootstrap themselves with the help of a globally distributed network of knowledge workers.
+
+### Values:
+Unity and diversity synergistically accomplished in parallel.
+
 ### What we are doing: 
+Creating Web3.0's premier news network with the world's first Crypto Native Corporation.
+
 
 ## Projects : 
 Our company is based around 3 projects: 
