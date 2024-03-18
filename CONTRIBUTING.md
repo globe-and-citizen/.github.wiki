@@ -57,6 +57,6 @@ When submitting a pull request, please follow these guidelines:
 
 ## License
 
-By contributing to this project, you agree that your contributions will be licensed under the [LICENSE](./LICENSE) file.
+By contributing to this project, you agree that your contributions will be licensed under the GPL-3 Licence.
 
 We appreciate your contributions and look forward to your involvement in our project! 
