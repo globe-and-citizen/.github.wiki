@@ -48,7 +48,7 @@ Thank you for considering contributing to our project! We appreciate your time a
 
 When submitting a pull request, please follow these guidelines:
 
-- Single responsability principle : Make sure your pull request addresses a single issue or feature
+- Single responsibility principle : Make sure your pull request addresses a single issue or feature
 - Clearly describe the purpose of your pull request.
 - Include any relevant information or context.
 - Ensure your code is well-tested and meets the project's standards.
@@ -57,6 +57,6 @@ When submitting a pull request, please follow these guidelines:
 
 ## License
 
-By contributing to this project, you agree that your contributions will be licensed under the GPL-3 Licence.
+By contributing to this project, you agree that your contributions will be licensed under the GPL-2 License.
 
 We appreciate your contributions and look forward to your involvement in our project! 
