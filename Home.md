@@ -18,10 +18,6 @@ Inline comments should follow conventions like https://jsdoc.app/about-getting-s
 3. Learning / teaching
 4. Feedback, concerns, comments.
 
-# Biweekly Group Meeting
-1. Group updates
-2. Feedback, concerns, comments
-3. Round table "show-and-tell"
 
 # \<Types\> of Commits
 (from: https://quasar.dev/how-to-contribute/commit-conventions#introduction)
@@ -39,6 +35,6 @@ Inline comments should follow conventions like https://jsdoc.app/about-getting-s
 - ci - changes to our Continuous Integrations configuration files and scripts (e.g. GitHub Actions)
  
 
-# OKR Maintain Discipline and move us all forward
-Ideally, we should all have our current objectives, plans, and status publically visible and published.
+# OKRs Maintain Discipline and Move Us All Forward
+Ideally, we should all have our current objectives, plans, and status publicly visible and published.
 
