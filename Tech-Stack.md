@@ -1,58 +1,56 @@
 # Globe & Citizen Stack
-
-## Javascript
-
-- Typescript
-- VueJs
-- Pinia
-- Vue Router
-- Tailwind CSS
-- DaisyUI
-
-Backend:
-
-- Express
-- JWT
-- PostgreSQL
-- Prisma
-
-QA:
-
-- Eslint
-- Prettier
-- Cypress
+## Frontend
+- JavaScript
+- TypeScript
+- Vue.js / Vue3
+- Tailwinds CSS, DaisyUI
 - Vue Test Utils
-- Titest
-- Sentry
+- Cypress
+
+## Backend
+- Node.js, Express.js
+- Golang
+
+## Web3.0
+- Ethereum 
+- Polygon
+- Solidity
+- Alchemy
+- Ether.js 
+
+## Database
+- Postgres
+- Prisma ORM
 
 ## Blockchain
-
-- SIWE
 - Solidity
 - Hardhat
 - EtherJs
+- SIWE
 - Metamask
 
-## Stack DevOps
+## Libraries and Others Tools
+- Git, Github
+- Eslint
+- Prettier
+- Vitest
+- Sentry
 
-- Docker
-- GCP
-- Git Github
-- Github Action
+## Cloud Providers
+- AWS
+- Google Cloud
 - Cloudflare
+- Docker
 
 ## Resources
-
 Here are some resources for learning VueJs & Web3
 
 VueJS:
-
 - <https://vuejs.org/>
 - <https://www.vuemastery.com/>
 - <https://vueschool.io/>
 
 Web3
-
 - <https://www.alchemy.com/university>
 - <https://docs.alchemy.com/docs/tutorials-overview>
 - <https://cryptozombies.io/fr/>
