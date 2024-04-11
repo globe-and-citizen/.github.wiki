@@ -1,10 +1,10 @@
 # Team goal
 
 The team goal is to be a Feature factory.
-Our goal is to be able to ship quickly a feature. We want to setup good principle and practice to be able to ship quickly a feature.
+Our goal is to be able to ship a feature quickly. We want to set up good principles and practice to be able to ship a feature quickly.
 
 This goal should be achieved in 3 months.
-This goal should be achieved by finishing thesse feature
+This goal should be achieved by finishing these feature
 
 - the Crypto Tips Feature
 - Create a company feature
@@ -38,14 +38,14 @@ For each team member
 
 ## Learning Path
 
-Why we need to learn and practice all learning subject in the team learning section?
+Why do we need to learn and practice all learning subjects in the team learning section?
 
 ### Collaboration
 
-This section is to learn how to work together, how to communicate, how to share knowledge and how to work together on a project where we want to ship quickly a feature.
+This section is to learn how to work together, how to communicate, how to share knowledge and how to work together on a project where we want to ship a feature quickly.
 In this section we will learn
 
-- how to use git flow in a project to ship quickly a feature.
+- how to use git flow in a project to ship a feature quickly.
   - What should be inside a branche.
   - What should be inside a PR
   - Why we should have feature per PR/branch
@@ -65,7 +65,7 @@ In this section we will learn
 
 ### Upgradability
 
-This section is to learn how to make a project upgradable. We want to be able to ship quickly a feature and we want to be able to add a feature to the project without breaking the project.
+This section is to learn how to make a project upgradable. We want to be able to ship a feature quickly and we want to be able to add a feature to the project without breaking the project.
 
 In this section we will learn
 
@@ -99,7 +99,7 @@ In this section we will learn
   - It helps you identify areas of your code that are not adequately covered by tests, allowing you to improve the quality and reliability of your software.
   - Code coverage tools can generate reports that show which parts of your code are covered by tests and which are not.
 
-### Primariy domain
+### Primary domain
 
 Web3
 Deploy & production
@@ -145,3 +145,5 @@ Deploy & production
 - Performance optimization
 - Progressive Web Apps (PWA)
 - Deployment and hosting options (e.g., Netlify, Vercel)
+
+
