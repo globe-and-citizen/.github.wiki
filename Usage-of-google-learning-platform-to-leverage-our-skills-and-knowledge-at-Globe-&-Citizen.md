@@ -1,4 +1,3 @@
-# Usage of google learning platform to leverage our skills and knowledge at Globe & Citizen
 
 At Globe & Citizen, continuous learning and skill enhancement are crucial for delivering top-notch services to our users. By leveraging Google's learning platforms, we can stay ahead of the curve in web development and cloud services. This article outlines the key platforms and courses that can benefit us as individuals and as a team, enhancing our expertise and ensuring we use Google services to their fullest potential.
 
